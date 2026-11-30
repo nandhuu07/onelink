@@ -11,6 +11,9 @@ const apiRoutes = require("./routes/api");
 
 app.use(express.json());
 app.use(express.static("public"));
+app.get("/:username", (req, res) => {
+    res.sendFile(__dirname + "/public/profile.html");
+});
 
 app.use(session({
     store: new SQLiteStore({

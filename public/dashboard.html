@@ -1,0 +1,70 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OneLink Dashboard</title>
+    <link rel="stylesheet" href="dashboard.css">
+</head>
+<body>
+
+    <header class="dashboard-header">
+        <h1>OneLink</h1>
+        <button id="logoutBtn">Logout</button>
+    </header>
+
+    <main class="dashboard-container">
+
+        <section class="dashboard-section">
+            <h2>My Profile</h2>
+
+            <form id="profileForm">
+                <label for="displayName">Display Name</label>
+                <input type="text" id="displayName" placeholder="Your name">
+                <label for="username">Username</label>
+                <input
+    type="text"
+    id="username"
+    placeholder="Choose a username"
+    required
+    minlength="3"
+    maxlength="20"
+                >
+
+                <label for="bio">Bio</label>
+                <textarea id="bio" placeholder="Write something about yourself"></textarea>
+
+                <label for="profileImage">Profile Image URL</label>
+                <input type="url" id="profileImage" placeholder="https://example.com/image.jpg">
+
+                <button type="submit">Save Profile</button>
+            </form>
+        </section>
+
+        <section class="dashboard-section">
+            <h2>Add a Link</h2>
+
+            <form id="linkForm">
+                <label for="linkTitle">Link Title</label>
+                <input type="text" id="linkTitle" placeholder="Instagram">
+
+                <label for="linkUrl">Link URL</label>
+                <input type="url" id="linkUrl" placeholder="https://instagram.com">
+
+                <button type="submit">Add Link</button>
+            </form>
+        </section>
+
+        <section class="dashboard-section">
+            <h2>My Links</h2>
+            <div id="myLinks">
+                <p>Your links will appear here.</p>
+            </div>
+        </section>
+
+    </main>
+
+    <script src="dashboard.js"></script>
+</body>
+</html>
